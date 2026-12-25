@@ -1,35 +1,53 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# JB³ DadChefAI — South African Edition
 
-# Run and deploy your AI Studio app
+**A family-focused cooking assistant that helps turn available ingredients into meal ideas.**
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Al47xagsvhN2GC6U4Vh7VWLQ0vR5A0h-
+DadChefAI is a React application aimed at South African households. The interface includes fridge, pantry and freezer inventories, photo-based ingredient analysis, recipe suggestions, shopping lists, lunchbox ideas and cooking-mode components. Its AI features depend on configured providers and have not been verified in this documentation review.
 
-## Run Locally
+## What the source contains
 
-**Prerequisites:**  Node.js
+- `App.tsx` — onboarding, kitchen inventories and navigation between inventory, shopping, recipes and lunchboxes.
+- `geminiService.ts` — ingredient and recipe AI request logic, with OpenAI-compatible and Gemini configuration paths.
+- `components/` — interface components including recipe cards, cooking mode and sidebar.
+- `DEPLOY_CPANEL.md` — deployment instructions.
 
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Configure AI provider in `.env.local`:
+Requires Node.js and npm.
 
-   OpenAI-compatible (recommended while Gemini is offline):
+```bash
+npm install
+```
 
-   ```
-   OPENAI_API_KEY=your_key
-   OPENAI_BASE_URL=https://api.openai.com/v1
-   OPENAI_MODEL=gpt-4.1-mini
-   ```
+Create `.env.local` with credentials for the provider you intend to use, as described by the existing application setup:
 
-   Gemini fallback (optional):
+```dotenv
+OPENAI_API_KEY=your_key
+OPENAI_BASE_URL=https://api.openai.com/v1
+OPENAI_MODEL=gpt-4.1-mini
+```
 
-   ```
-   GEMINI_API_KEY=your_key
-   ```
+Or configure Gemini using `GEMINI_API_KEY`. Keep real API keys out of version control. Review the application's credential-handling architecture before exposing it to public users.
 
-3. Run the app:
-   `npm run dev`
+```bash
+npm run dev
+npm run build
+```
+
+These commands are defined in `package.json`; they have not been executed as part of this review.
+
+## Development resources
+
+- [Original DadChefAI project in Google AI Studio](https://ai.studio/apps/drive/1Al47xagsvhN2GC6U4Vh7VWLQ0vR5A0h-)
+
+## Project status
+
+**Development prototype.** Recipes and ingredient analysis are AI-assisted and should be checked for accuracy, food allergies and dietary requirements.
+
+## Related repository
+
+A [separate private South African DadChefAI edition](https://github.com/JB3Ai/dadchefai_south_african_edition) exists under JB³. This README does not claim that the two repositories automatically synchronise or identify either as canonical.
+
+Part of the [JB³ portfolio](https://github.com/JB3Ai/JB3Ai). OS³ integration is not confirmed.
