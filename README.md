@@ -38,6 +38,10 @@ npm run build
 
 These commands are defined in `package.json`; they have not been executed as part of this review.
 
+## Development resources
+
+- [Original DadChefAI project in Google AI Studio](https://ai.studio/apps/drive/1Al47xagsvhN2GC6U4Vh7VWLQ0vR5A0h-)
+
 ## Project status
 
 **Development prototype.** Recipes and ingredient analysis are AI-assisted and should be checked for accuracy, food allergies and dietary requirements.
