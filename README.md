@@ -29,7 +29,7 @@ OPENAI_BASE_URL=https://api.openai.com/v1
 OPENAI_MODEL=gpt-4.1-mini
 ```
 
-Or configure Gemini using `GEMINI_API_KEY`. Keep real API keys out of version control. Review the application's credential-handling architecture before exposing it to public users.
+Or configure Gemini using `GEMINI_API_KEY`. Keep real API keys out of version control. **Before public deployment, confirm that API keys remain server-side:** Vite frontend bundles and browser requests can expose secrets when provider credentials are embedded or forwarded from client-side code. Route provider requests through a secured backend or equivalent server-side proxy, and validate the deployed build and network traffic for key exposure.
 
 ```bash
 npm run dev
