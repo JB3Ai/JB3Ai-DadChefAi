@@ -48,6 +48,6 @@ These commands are defined in `package.json`; they have not been executed as par
 
 ## Related repository
 
-A [separate private South African DadChefAI edition](https://github.com/JB3Ai/dadchefai_south_african_edition) exists under JB³. This README does not claim that the two repositories automatically synchronise or identify either as canonical.
+DadChefAI is part of the wider JB³ portfolio. This repository documents the South African Edition prototype; its relationship to any future variants or integrations has not been established.
 
 Part of the [JB³ portfolio](https://github.com/JB3Ai/JB3Ai). OS³ integration is not confirmed.
